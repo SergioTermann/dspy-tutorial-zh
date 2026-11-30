@@ -17,7 +17,7 @@
 ## 快速开始
 
 ```bash
-pip install -U dspy numpy jupyter
+pip install -U "dspy[optuna]" numpy pandas jupyter
 jupyter notebook dspy_tutorial_zh.ipynb
 ```
 
